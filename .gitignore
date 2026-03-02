@@ -12,9 +12,9 @@ node_modules/
 dist/
 .DS_Store
 
-# Large Models (Ignored for GitHub limits)
-models/*.pth
-models/*.gguf
+# Large Models & Temp Data
+models/
+temp_prediction.jpg
 
 # Vite
 Frontend/dist/
