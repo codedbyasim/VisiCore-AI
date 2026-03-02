@@ -78,10 +78,6 @@ The backend is configured to serve the pre-built frontend from the `static` fold
 └── README.md           # Project Documentation
 ```
 
-## ⚠️ Disclaimer
-
-This system is a screening tool and should only be used for educational and research purposes. Diagnosis should always be confirmed by a board-certified ophthalmologist.
-
 ---
 
 Created by VisiCore AI Team.
