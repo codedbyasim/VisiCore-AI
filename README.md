@@ -23,7 +23,7 @@ VisiCore AI is a professional-grade screening tool designed to detect Diabetic R
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/codedbyasim/VisiCore-AI
+   git clone https://github.com/codedbyasim/VisiCore-AI.git
    cd VisiCore-AI
    ```
 
@@ -41,7 +41,9 @@ VisiCore AI is a professional-grade screening tool designed to detect Diabetic R
    ```
 
 4. **Prepare Models:**
-   Place your model files in the `models/` directory.
+   Create a `models/` directory in the root and download the following models:
+   - **Vision Model (PTH):** [dr_model_complete.pth](https://huggingface.co/asimhanif123/dr_model_complete.pth)
+   - **Language Model (GGUF):** [Qwen2.5-1.5B-Instruct-Q4_K_M](https://huggingface.co/enacimie/Qwen2.5-1.5B-Instruct-Q4_K_M-GGUF/)
 
 ## 🏃 Project Setup
 
