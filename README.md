@@ -23,8 +23,8 @@ VisiCore AI is a professional-grade screening tool designed to detect Diabetic R
 1. **Clone the repository:**
 
    ```bash
-   git clone <your-repo-url>
-   cd diabetic-retinopathy-detection
+   git clone https://github.com/codedbyasim/VisiCore-AI
+   cd VisiCore-AI
    ```
 
 2. **Install Backend Dependencies:**
