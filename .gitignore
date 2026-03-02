@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+logs.txt
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Large Models (Ignored for GitHub limits)
+models/*.pth
+models/*.gguf
+
+# Vite
+Frontend/dist/
+Frontend/.env
+build.log

@@ -1,0 +1,13 @@
+flask
+torch
+torchvision
+opencv-python
+numpy
+pandas
+Pillow
+tqdm
+scikit-learn
+matplotlib
+seaborn
+requests
+llama-cpp-python
