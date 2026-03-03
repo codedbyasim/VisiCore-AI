@@ -77,7 +77,3 @@ The backend is configured to serve the pre-built frontend from the `static` fold
 ├── requirements.txt    # Python Dependencies
 └── README.md           # Project Documentation
 ```
-
----
-
-Created by VisiCore AI Team.
